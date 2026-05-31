@@ -78,7 +78,7 @@ class IngestionPipeline:
                 raw_jobs = connector.fetch_normalized(params)
                 result.fetched = len(raw_jobs)
                 for raw in raw_jobs:
-                    job = normalize_job(raw, connector.apply_type)
+                    job = normalize_job(raw, connector.apply_type, connector.ats_provider)
                     all_jobs.append(job)
                     result.normalized += 1
             except ConnectorError as exc:

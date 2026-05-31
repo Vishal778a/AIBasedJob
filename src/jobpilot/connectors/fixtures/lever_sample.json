@@ -1,0 +1,18 @@
+[
+  {
+    "id": "a1b2c3d4-0001",
+    "text": "Backend Engineer (Go)",
+    "categories": { "location": "Berlin, Germany", "commitment": "Full-time", "team": "Platform" },
+    "hostedUrl": "https://jobs.lever.co/initech/a1b2c3d4-0001",
+    "descriptionPlain": "Build high-throughput services in Go and Kafka. Postgres and Docker experience valued.",
+    "createdAt": 1779100000000
+  },
+  {
+    "id": "a1b2c3d4-0002",
+    "text": "Senior Frontend Engineer",
+    "categories": { "location": "Remote", "commitment": "Full-time", "team": "Web" },
+    "hostedUrl": "https://jobs.lever.co/initech/a1b2c3d4-0002",
+    "descriptionPlain": "Lead our React and TypeScript web app. Strong CSS and GraphQL skills required.",
+    "createdAt": 1779200000000
+  }
+]

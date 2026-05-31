@@ -95,10 +95,7 @@ class AdzunaConnector(SourceConnector):
         if params.where:
             query["where"] = params.where
         country = (params.country or "gb").lower()
-        return (
-            f"{self.BASE_URL}/{country}/search/{page}?"
-            + urllib.parse.urlencode(query)
-        )
+        return f"{self.BASE_URL}/{country}/search/{page}?" + urllib.parse.urlencode(query)
 
     def fetch(self, params: SearchParams) -> Iterable[dict]:
         url = self.build_url(params)
@@ -159,7 +156,5 @@ def _as_float(value: object) -> float | None:
 
 
 def _looks_remote(payload: dict) -> bool:
-    haystack = " ".join(
-        str(payload.get(k, "")) for k in ("title", "description")
-    ).lower()
+    haystack = " ".join(str(payload.get(k, "")) for k in ("title", "description")).lower()
     return "remote" in haystack or "work from home" in haystack

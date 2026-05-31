@@ -14,6 +14,7 @@ MVP has zero dependencies; the design replaces it with an ML enricher later.
 from __future__ import annotations
 
 import re
+from datetime import timezone
 
 from jobpilot.shared.models import (
     ApplyType,
@@ -26,12 +27,45 @@ from jobpilot.shared.money import normalize_salary
 
 # A small, extensible skills dictionary for rule-based extraction.
 _SKILL_VOCAB: tuple[str, ...] = (
-    "python", "java", "javascript", "typescript", "go", "rust", "c++", "c#",
-    "react", "vue", "angular", "node", "fastapi", "django", "flask", "spring",
-    "postgresql", "mysql", "mongodb", "redis", "elasticsearch", "opensearch",
-    "aws", "gcp", "azure", "docker", "kubernetes", "terraform",
-    "sql", "scikit-learn", "tensorflow", "pytorch", "pandas", "spark",
-    "css", "html", "graphql", "rest", "kafka",
+    "python",
+    "java",
+    "javascript",
+    "typescript",
+    "go",
+    "rust",
+    "c++",
+    "c#",
+    "react",
+    "vue",
+    "angular",
+    "node",
+    "fastapi",
+    "django",
+    "flask",
+    "spring",
+    "postgresql",
+    "mysql",
+    "mongodb",
+    "redis",
+    "elasticsearch",
+    "opensearch",
+    "aws",
+    "gcp",
+    "azure",
+    "docker",
+    "kubernetes",
+    "terraform",
+    "sql",
+    "scikit-learn",
+    "tensorflow",
+    "pytorch",
+    "pandas",
+    "spark",
+    "css",
+    "html",
+    "graphql",
+    "rest",
+    "kafka",
 )
 
 _SENIORITY_RULES: tuple[tuple[Seniority, tuple[str, ...]], ...] = (
@@ -95,6 +129,11 @@ def normalize_job(
         raw.salary_min, raw.salary_max, raw.currency, raw.salary_period
     )
 
+    # Ensure posted_at is timezone-aware (some sources emit date-only/naive values).
+    posted_at = raw.posted_at
+    if posted_at is not None and posted_at.tzinfo is None:
+        posted_at = posted_at.replace(tzinfo=timezone.utc)
+
     return Job(
         source=raw.source,
         source_job_id=raw.source_job_id,
@@ -114,5 +153,5 @@ def normalize_job(
         seniority=classify_seniority(raw.title, description),
         employment_type=classify_employment(raw.employment_type),
         ats_provider=ats_provider,
-        posted_at=raw.posted_at,
+        posted_at=posted_at,
     )

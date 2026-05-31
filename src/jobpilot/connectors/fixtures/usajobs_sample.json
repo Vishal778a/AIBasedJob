@@ -1,0 +1,45 @@
+{
+  "SearchResult": {
+    "SearchResultCount": 2,
+    "SearchResultItems": [
+      {
+        "MatchedObjectId": "800001",
+        "MatchedObjectDescriptor": {
+          "PositionID": "IT-2026-800001",
+          "PositionTitle": "Information Technology Specialist",
+          "OrganizationName": "Department of Commerce",
+          "PositionURI": "https://www.usajobs.gov/job/800001",
+          "PositionLocationDisplay": "Washington, DC",
+          "PositionRemuneration": [
+            { "MinimumRange": "99000", "MaximumRange": "128000", "RateIntervalCode": "PA" }
+          ],
+          "PublicationStartDate": "2026-05-20",
+          "UserArea": {
+            "Details": {
+              "JobSummary": "Lead IT modernization projects. Python and cloud experience preferred."
+            }
+          }
+        }
+      },
+      {
+        "MatchedObjectId": "800002",
+        "MatchedObjectDescriptor": {
+          "PositionID": "DS-2026-800002",
+          "PositionTitle": "Data Scientist",
+          "OrganizationName": "Department of Energy",
+          "PositionURI": "https://www.usajobs.gov/job/800002",
+          "PositionLocationDisplay": "Remote, US",
+          "PositionRemuneration": [
+            { "MinimumRange": "112000", "MaximumRange": "145000", "RateIntervalCode": "PA" }
+          ],
+          "PublicationStartDate": "2026-05-26",
+          "UserArea": {
+            "Details": {
+              "JobSummary": "Build statistical models in Python and SQL. Remote eligible."
+            }
+          }
+        }
+      }
+    ]
+  }
+}

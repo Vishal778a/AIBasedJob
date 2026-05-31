@@ -9,10 +9,21 @@ pipeline catching ``ConnectorError`` per source).
 from __future__ import annotations
 
 import abc
+import re
 from collections.abc import Iterable
 from dataclasses import dataclass
 
 from jobpilot.shared.models import ApplyType, RawJob
+
+_TAG_RE = re.compile(r"<[^>]+>")
+_WS_RE = re.compile(r"\s+")
+
+
+def strip_html(text: str | None) -> str:
+    """Crudely strip HTML tags and collapse whitespace (ATS feeds return HTML)."""
+    if not text:
+        return ""
+    return _WS_RE.sub(" ", _TAG_RE.sub(" ", text)).strip()
 
 
 class ConnectorError(RuntimeError):
@@ -23,9 +34,9 @@ class ConnectorError(RuntimeError):
 class SearchParams:
     """Provider-agnostic search inputs for a fetch run."""
 
-    what: str | None = None       # keywords
-    where: str | None = None      # location text
-    country: str = "gb"           # ISO-ish country code used by some providers
+    what: str | None = None  # keywords
+    where: str | None = None  # location text
+    country: str = "gb"  # ISO-ish country code used by some providers
     max_results: int = 50
     remote_only: bool = False
 
@@ -38,6 +49,9 @@ class SourceConnector(abc.ABC):
 
     #: The apply mechanism this source supports (drives the apply tier).
     apply_type: ApplyType = ApplyType.DEEPLINK
+
+    #: For ATS sources, the provider name recorded on each job (e.g. "greenhouse").
+    ats_provider: str | None = None
 
     @abc.abstractmethod
     def fetch(self, params: SearchParams) -> Iterable[dict]:
