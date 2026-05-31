@@ -25,7 +25,7 @@ from typing import Any
 class ApplyType(str, enum.Enum):
     """How a user can apply to a job — drives the tiered apply engine (Req 6)."""
 
-    ATS = "ats"            # Tier 1: native in-app submission (Greenhouse, Lever)
+    ATS = "ats"  # Tier 1: native in-app submission (Greenhouse, Lever)
     EXTERNAL = "external"  # Tier 2: assisted autofill on an external form
     DEEPLINK = "deeplink"  # Tier 3: link out + manual status tracking
 

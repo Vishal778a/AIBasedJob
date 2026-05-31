@@ -1,0 +1,26 @@
+{
+  "jobs": [
+    {
+      "id": 9001,
+      "title": "Remote DevOps Engineer",
+      "company_name": "Hooli",
+      "candidate_required_location": "Worldwide",
+      "url": "https://remotive.com/remote-jobs/devops/9001",
+      "description": "<p>Manage our Kubernetes and Terraform infrastructure on AWS. Strong Docker skills.</p>",
+      "publication_date": "2026-05-28T10:00:00Z",
+      "job_type": "full_time",
+      "category": "DevOps / Sysadmin"
+    },
+    {
+      "id": 9002,
+      "title": "Remote Full Stack Developer",
+      "company_name": "Pied Piper",
+      "candidate_required_location": "Europe",
+      "url": "https://remotive.com/remote-jobs/dev/9002",
+      "description": "<p>Build features with React, TypeScript and Node. GraphQL a plus.</p>",
+      "publication_date": "2026-05-29T08:30:00Z",
+      "job_type": "full_time",
+      "category": "Software Development"
+    }
+  ]
+}

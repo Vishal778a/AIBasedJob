@@ -6,9 +6,31 @@ Check off tasks as they are completed.
 
 ---
 
+## Implementation status (zero-dependency MVP)
+
+The full product surface across Phases 0–4 is implemented as a **zero-dependency,
+stdlib-only MVP** so it runs and is tested without network access (127 tests).
+The behavior of each task is realized; the production-grade *infrastructure* for
+some tasks is deliberately stubbed behind narrow interfaces for later swap-in:
+
+- **Implemented end-to-end:** source connectors (Adzuna, Greenhouse, Lever,
+  Remotive, USAJobs, Arbeitnow), normalization, dedup, ingestion pipeline,
+  search, accounts/sessions, resume parsing, AI matching + explanations +
+  feedback, saved searches/alerts, cover letters + resume suggestions, tiered
+  apply engine + tracker, browser extension, i18n, compliance (export/delete +
+  attribution), observability metrics, full HTTP API + CLI.
+- **Stubbed for later (interface-compatible):** Postgres/pgvector + OpenSearch
+  (in-memory catalog stands in), learned embeddings (TF/cosine stands in), LLM
+  generation (templates stand in), the FastAPI BFF (`http.server` stands in),
+  real OAuth providers, PDF/DOCX resume extraction, and the Next.js web client.
+
+See `README.md` for the feature-to-file map and how to run the `demo`.
+
+---
+
 ## Phase 0 — Foundations
 
-- [ ] 1. Initialize monorepo and tooling
+- [x] 1. Initialize monorepo and tooling
   - Create workspace structure: `apps/web`, `apps/api`, `apps/workers`,
     `packages/shared`, `infra`.
   - Add linting, formatting, type-checking, and a root README.

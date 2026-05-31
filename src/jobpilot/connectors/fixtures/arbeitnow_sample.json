@@ -1,0 +1,28 @@
+{
+  "data": [
+    {
+      "slug": "senior-java-engineer-acme-berlin",
+      "title": "Senior Java Engineer",
+      "company_name": "Acme GmbH",
+      "location": "Berlin, Germany",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/senior-java-engineer-acme-berlin",
+      "description": "Build microservices with Java and Spring. Kafka and PostgreSQL experience valued.",
+      "tags": ["java", "spring", "kafka"],
+      "job_types": ["full_time"],
+      "created_at": 1779000000
+    },
+    {
+      "slug": "remote-python-developer-globex-eu",
+      "title": "Remote Python Developer",
+      "company_name": "Globex Software",
+      "location": "Remote - Germany",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/remote-python-developer-globex-eu",
+      "description": "Work on data pipelines with Python, Django and PostgreSQL. Fully remote within the EU.",
+      "tags": ["python", "django"],
+      "job_types": ["full_time"],
+      "created_at": 1779050000
+    }
+  ]
+}

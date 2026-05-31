@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "id": 7001,
+      "title": "Senior Python Engineer",
+      "company_name": "Globex Software",
+      "location": { "name": "London, UK" },
+      "absolute_url": "https://boards.greenhouse.io/globex/jobs/7001",
+      "updated_at": "2026-05-24T12:00:00Z",
+      "content": "<p>We are hiring a <b>Senior Python Engineer</b> to build our platform. Stack: Python, FastAPI, PostgreSQL, AWS, Kubernetes.</p>"
+    },
+    {
+      "id": 7002,
+      "title": "Machine Learning Engineer",
+      "company_name": "Globex Software",
+      "location": { "name": "Remote - EU" },
+      "absolute_url": "https://boards.greenhouse.io/globex/jobs/7002",
+      "updated_at": "2026-05-27T09:00:00Z",
+      "content": "<p>Build ML pipelines with Python, PyTorch and Spark. Remote within the EU.</p>"
+    }
+  ]
+}
