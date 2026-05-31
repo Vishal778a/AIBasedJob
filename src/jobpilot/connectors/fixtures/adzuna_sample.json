@@ -1,0 +1,70 @@
+{
+  "count": 5,
+  "results": [
+    {
+      "id": "4001",
+      "title": "Senior Python Engineer (Remote)",
+      "company": { "display_name": "Globex Software" },
+      "location": { "display_name": "London, UK", "area": ["UK", "London"] },
+      "salary_min": 80000,
+      "salary_max": 100000,
+      "description": "We are hiring a senior Python engineer to work on our distributed data platform. Remote-friendly. Experience with FastAPI, PostgreSQL and AWS preferred.",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/details/4001",
+      "created": "2026-05-20T09:30:00Z",
+      "contract_time": "full_time",
+      "category": { "label": "IT Jobs" }
+    },
+    {
+      "id": "4002",
+      "title": "Frontend Developer",
+      "company": { "display_name": "Initech" },
+      "location": { "display_name": "Manchester, UK", "area": ["UK", "Manchester"] },
+      "salary_min": 45000,
+      "salary_max": 55000,
+      "description": "Join our team building React applications. Strong TypeScript and CSS skills required.",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/details/4002",
+      "created": "2026-05-22T14:00:00Z",
+      "contract_time": "full_time",
+      "category": { "label": "IT Jobs" }
+    },
+    {
+      "id": "4003",
+      "title": "Data Scientist",
+      "company": { "display_name": "Hooli" },
+      "location": { "display_name": "Remote, UK" },
+      "salary_min": 65000,
+      "salary_max": 90000,
+      "description": "Work from home role. Build machine learning models for recommendation systems. Python, scikit-learn, and SQL essential.",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/details/4003",
+      "created": "2026-05-25T08:15:00Z",
+      "contract_time": "full_time",
+      "category": { "label": "IT Jobs" }
+    },
+    {
+      "id": "4004",
+      "title": "Junior QA Tester",
+      "company": { "display_name": "Initech" },
+      "location": { "display_name": "Leeds, UK", "area": ["UK", "Leeds"] },
+      "salary_min": null,
+      "salary_max": null,
+      "description": "Entry-level quality assurance role. Manual and automated testing.",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/details/4004",
+      "created": "2026-05-26T11:45:00Z",
+      "contract_time": "part_time",
+      "category": { "label": "IT Jobs" }
+    },
+    {
+      "id": "4005",
+      "title": "Senior Python Engineer",
+      "company": { "display_name": "Globex Software" },
+      "location": { "display_name": "London, UK", "area": ["UK", "London"] },
+      "salary_min": 82000,
+      "salary_max": 98000,
+      "description": "Duplicate-style posting of the senior Python engineer role on a different board feed.",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/details/4005",
+      "created": "2026-05-21T10:00:00Z",
+      "contract_time": "full_time",
+      "category": { "label": "IT Jobs" }
+    }
+  ]
+}
